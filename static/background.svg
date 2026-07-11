@@ -1,0 +1,99 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#grad1)"/>
+
+  <!-- Stars -->
+  <circle cx="100" cy="60" r="3" fill="#ffffff" opacity="0.6"/>
+  <circle cx="300" cy="120" r="2" fill="#ffffff" opacity="0.4"/>
+  <circle cx="500" cy="40" r="3" fill="#ffffff" opacity="0.7"/>
+  <circle cx="750" cy="90" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="1000" cy="50" r="3" fill="#ffffff" opacity="0.6"/>
+  <circle cx="1200" cy="100" r="2" fill="#ffffff" opacity="0.4"/>
+  <circle cx="1400" cy="60" r="3" fill="#ffffff" opacity="0.7"/>
+  <circle cx="1600" cy="140" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="200" cy="180" r="2" fill="#ffffff" opacity="0.3"/>
+  <circle cx="900" cy="30" r="2" fill="#ffffff" opacity="0.6"/>
+  <circle cx="1100" cy="160" r="3" fill="#ffffff" opacity="0.4"/>
+  <circle cx="1700" cy="80" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="1850" cy="50" r="3" fill="#ffffff" opacity="0.6"/>
+  <circle cx="650" cy="150" r="2" fill="#ffffff" opacity="0.4"/>
+  <circle cx="1500" cy="40" r="2" fill="#ffffff" opacity="0.5"/>
+
+  <!-- Moon -->
+  <circle cx="1700" cy="150" r="80" fill="#0f3460"/>
+  <circle cx="1740" cy="120" r="65" fill="#1a1a2e"/>
+
+  <!-- Far background buildings -->
+  <rect x="0" y="500" width="150" height="400" fill="#0f3460" opacity="0.7"/>
+  <rect x="20" y="450" width="110" height="50" fill="#0f3460" opacity="0.7"/>
+  <rect x="170" y="540" width="130" height="360" fill="#0f3460" opacity="0.6"/>
+  <rect x="310" y="480" width="170" height="420" fill="#0f3460" opacity="0.7"/>
+  <rect x="490" y="520" width="120" height="380" fill="#0f3460" opacity="0.6"/>
+  <rect x="620" y="490" width="140" height="410" fill="#0f3460" opacity="0.7"/>
+  <rect x="1400" y="500" width="150" height="400" fill="#0f3460" opacity="0.6"/>
+  <rect x="1560" y="470" width="160" height="430" fill="#0f3460" opacity="0.7"/>
+  <rect x="1730" y="510" width="140" height="390" fill="#0f3460" opacity="0.6"/>
+  <rect x="1880" y="490" width="100" height="410" fill="#0f3460" opacity="0.7"/>
+
+  <!-- Building windows -->
+  <rect x="30" y="510" width="25" height="20" fill="#e94560" opacity="0.6"/>
+  <rect x="70" y="510" width="25" height="20" fill="#ffd700" opacity="0.3"/>
+  <rect x="30" y="550" width="25" height="20" fill="#e94560" opacity="0.5"/>
+  <rect x="70" y="550" width="25" height="20" fill="#ffd700" opacity="0.4"/>
+  <rect x="320" y="495" width="30" height="25" fill="#ffd700" opacity="0.4"/>
+  <rect x="365" y="495" width="30" height="25" fill="#ffd700" opacity="0.6"/>
+  <rect x="320" y="535" width="30" height="25" fill="#ffd700" opacity="0.3"/>
+  <rect x="365" y="535" width="30" height="25" fill="#e94560" opacity="0.5"/>
+  <rect x="1410" y="515" width="28" height="22" fill="#e94560" opacity="0.5"/>
+  <rect x="1450" y="515" width="28" height="22" fill="#ffd700" opacity="0.4"/>
+  <rect x="1570" y="485" width="30" height="25" fill="#e94560" opacity="0.6"/>
+  <rect x="1615" y="485" width="30" height="25" fill="#ffd700" opacity="0.3"/>
+
+  <!-- Ground -->
+  <rect x="0" y="820" width="1920" height="260" fill="#0a0a1a"/>
+
+  <!-- House 1 left -->
+  <rect x="150" y="660" width="280" height="200" fill="#16213e"/>
+  <polygon points="150,660 430,660 290,540" fill="#e94560"/>
+  <rect x="210" y="740" width="70" height="120" fill="#0f3460"/>
+  <rect x="310" y="720" width="80" height="70" fill="#0f3460"/>
+  <rect x="318" y="728" width="28" height="25" fill="#ffd700" opacity="0.5"/>
+  <rect x="354" y="728" width="28" height="25" fill="#ffd700" opacity="0.3"/>
+
+  <!-- House 2 center big -->
+  <rect x="760" y="580" width="400" height="270" fill="#1a1a40"/>
+  <polygon points="760,580 1160,580 960,420" fill="#533483"/>
+  <rect x="890" y="710" width="140" height="140" fill="#0f3460"/>
+  <rect x="775" y="620" width="100" height="80" fill="#0f3460"/>
+  <rect x="783" y="628" width="38" height="32" fill="#ffd700" opacity="0.6"/>
+  <rect x="829" y="628" width="38" height="32" fill="#ffd700" opacity="0.4"/>
+  <rect x="1055" y="620" width="100" height="80" fill="#0f3460"/>
+  <rect x="1063" y="628" width="38" height="32" fill="#ffd700" opacity="0.5"/>
+  <rect x="1109" y="628" width="38" height="32" fill="#ffd700" opacity="0.3"/>
+
+  <!-- House 3 right -->
+  <rect x="1450" y="650" width="300" height="210" fill="#16213e"/>
+  <polygon points="1450,650 1750,650 1600,520" fill="#e94560"/>
+  <rect x="1520" y="730" width="75" height="130" fill="#0f3460"/>
+  <rect x="1620" y="700" width="90" height="75" fill="#0f3460"/>
+  <rect x="1628" y="708" width="32" height="28" fill="#ffd700" opacity="0.5"/>
+  <rect x="1668" y="708" width="32" height="28" fill="#ffd700" opacity="0.3"/>
+
+  <!-- Road -->
+  <rect x="0" y="820" width="1920" height="40" fill="#111120"/>
+  <line x1="0" y1="840" x2="1920" y2="840" stroke="#ffd700" stroke-width="5" stroke-dasharray="80,50" opacity="0.4"/>
+
+  <!-- Glow under houses -->
+  <ellipse cx="290" cy="825" rx="150" ry="15" fill="#e94560" opacity="0.15"/>
+  <ellipse cx="960" cy="825" rx="200" ry="15" fill="#533483" opacity="0.2"/>
+  <ellipse cx="1600" cy="825" rx="160" ry="15" fill="#e94560" opacity="0.15"/>
+
+  <!-- Subtle title -->
+  <text x="960" y="1000" text-anchor="middle" font-family="sans-serif" font-size="36" fill="#ffffff" opacity="0.15" font-weight="500" letter-spacing="10">HOUSE PRICING PREDICTOR</text>
+</svg>

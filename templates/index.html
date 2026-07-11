@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <h1> House Pricing Predictor</h1>
+
+    <div class="container">
+        <form action="/predict" method="POST">
+            <div class="GrLiveArea">
+                     <label for=""><i class="fa-solid fa-house"></i>Enter Gr Liv Area:</label>
+                <input type="number" placeholder="GRLIV Area" name="Gr Liv Area" id="">
+            </div>
+        
+            <div class="Overal Qual""> 
+                    <label for=""><i class="fa-solid fa-star"></i>Enter Overal Qual:</label>
+                    <input type="number" placeholder="Overal Qual" name="Overal Qual" id="">
+            </div>
+        
+        
+            <div class="Total Bsmt SF"">
+                    <label for=""><i class="fa-solid fa-layer-group"></i>Enter Total Bsmt SF:</label>
+                    <input type="number" placeholder="Total Bsmt SF" name="Total Bsmt SF" id="">
+            </div>
+        
+            <div class="Year Built"">
+                    <label for=""><i class="fa-solid fa-calendar"></i>Enter Year Built:</label>
+                    <input type="number" placeholder="Year Built" name="Year Built" id="">
+            </div>
+        
+            <div class="Full Bath"">
+                    <label for=""><i class="fa-solid fa-bath"></i>Enter Full Bath:</label>
+                    <input type="number" placeholder="Full Bath" name="Full Bath" id="">
+            </div>
+            <div class="Garage Cars"">
+                    <label for=""><i class="fa-solid fa-car"></i>Enter Garage Cars:</label>
+                    <input type="number" placeholder="Garage Cars" name="Garage Cars" id="">
+            </div>
+        
+            <button type="submit" id="predict">Predict Price</button>
+        
+            <div id="result">
+                    <h3>{{ prediction }}</h3>
+        
+            </div>
+            </form>
+            
+
+    </div>
+  
+       
+        
+      
+   
+    
+
+
+
+  
+
+    
+</body>
+</html>
