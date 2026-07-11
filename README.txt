@@ -1,6 +1,4 @@
 Project: House Price Prediction
-Group: 16
-Members: Mobeen, Kashaf
 
 Dataset: Ames Housing Dataset
 Source: https://www.kaggle.com/datasets/prevek18/ames-housing-dataset
